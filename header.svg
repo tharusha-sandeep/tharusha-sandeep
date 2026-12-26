@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <defs>
+    <linearGradient id="headerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1F" />
+      <stop offset="50%" stop-color="#0F2547" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="waveOverlay" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <path d="M0,0 L1200,0 L1200,175 Q900,225 600,180 T0,190 Z" fill="url(#headerBg)" />
+  <path d="M0,155 Q320,215 640,165 T1200,160 L1200,175 Q900,225 600,180 T0,190 Z" fill="url(#waveOverlay)" />
+
+  <text x="600" y="78" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="0.5">
+    Tharusha Ranasinghe
+  </text>
+  <text x="600" y="114" text-anchor="middle" fill="#BFDBFE" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">
+    Software Engineer Intern  •  BSc (Hons) IT Undergraduate @ SLIIT
+  </text>
+  <text x="600" y="148" text-anchor="middle" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600">
+    &lt; Building Full-Stack Web Applications /&gt;
+  </text>
+</svg>
