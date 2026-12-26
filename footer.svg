@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060D1F" />
+      <stop offset="50%" stop-color="#0F2547" />
+      <stop offset="100%" stop-color="#1B3A6B" />
+    </linearGradient>
+    <linearGradient id="footerWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.10" />
+    </linearGradient>
+  </defs>
+
+  <path d="M0,40 Q300,-10 600,35 T1200,25 L1200,120 L0,120 Z" fill="url(#footerBg)" />
+  <path d="M0,55 Q320,10 640,50 T1200,38 L1200,25 Q900,80 600,35 T0,40 Z" fill="url(#footerWave)" />
+
+  <text x="600" y="84" text-anchor="middle" fill="#E6F1FF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17" font-style="italic" letter-spacing="0.4">
+    Always learning. Always building.
+  </text>
+</svg>
