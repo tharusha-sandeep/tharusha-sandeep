@@ -4,9 +4,9 @@
 
 <p>
   <strong>
-    <a href="https://tharusha-portfolio-five.vercel.app/#home">🌐 Portfolio</a>
+    <a href="[https://tharusha-portfolio-five.vercel.app/#home](https://tharusha-portfolio-five.vercel.app/#home)">🌐 Portfolio</a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
-    <a href="https://www.linkedin.com/in/tharusha-ranasinghe-/">💼 LinkedIn</a>
+    <a href="[https://www.linkedin.com/in/tharusha-ranasinghe-/](https://www.linkedin.com/in/tharusha-ranasinghe-/)">💼 LinkedIn</a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
     <a href="mailto:tharusandeep2001@gmail.com">📧 Email</a>
   </strong>
@@ -23,11 +23,11 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
 ```json
 {
   "role": "Software Engineer Intern",
-  "education": "BSc (Hons) in Information Technology — SLIIT (2023 – 2027)",
+  "degree": "BSc (Hons) in IT — SLIIT (2023 – 2027)",
   "location": "Sri Lanka",
-  "buildingWith": ["React", "Node.js", "Express", "Python (Flask)", "Spring Boot"],
+  "stack": ["React", "Node.js", "Express", "Flask", "Spring Boot"],
   "databases": ["MongoDB", "PostgreSQL", "SQLite", "SQL"],
-  "focusAreas": ["Full-Stack Web Apps", "REST APIs", "OOP", "DSA", "Database Design"]
+  "focus": ["Web Apps", "REST APIs", "OOP", "DSA", "DB Design"]
 }
 ```
 
@@ -35,14 +35,20 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
 
 ### 🛠️ Tech Stack & Tools
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `Python` `JavaScript` `Java` `C++` `C` |
-| **Frontend** | `React.js` `HTML5` `CSS3` |
-| **Backend** | `Node.js` `Express.js` `Flask` `Spring Boot` |
-| **Databases** | `MongoDB` `PostgreSQL` `SQLite` `SQL` |
-| **Tools** | `Git` `GitHub` `VS Code` `MongoDB Compass` |
-| **Fundamentals** | `OOP` `Data Structures & Algorithms` `REST APIs` `MVC` `Database Design` `Agile / Scrum` |
+<div align="center">
+  <img src="./stack.svg" width="100%" alt="Tech Stack and Tools" />
+</div>
+
+<details>
+  <summary>View as plain text</summary>
+
+  * **Languages:** Python, JavaScript, Java, C++, C
+  * **Frontend:** React.js, HTML5, CSS3
+  * **Backend:** Node.js, Express.js, Flask, Spring Boot
+  * **Databases:** MongoDB, PostgreSQL, SQLite, SQL
+  * **Tools:** Git, GitHub, VS Code, MongoDB Compass
+  * **Fundamentals:** OOP, Data Structures & Algorithms, REST APIs, MVC Architecture, Database Design, Agile / Scrum[cite: 1]
+</details>
 
 ---
 
@@ -58,7 +64,7 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
       <p>
         <code>Python</code> <code>Flask</code> <code>SQLite</code> <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code>
       </p>
-      <a href="https://github.com/tharusha-sandeep/Library-Management-System"><strong>🔗 View Repository →</strong></a>
+      <a href="[https://github.com/tharusha-sandeep/Library-Management-System](https://github.com/tharusha-sandeep/Library-Management-System)"><strong>🔗 View Repository →</strong></a>
     </td>
   </tr>
   <tr>
@@ -70,7 +76,7 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
       <p>
         <code>React</code> <code>Spring Boot</code> <code>PostgreSQL</code>
       </p>
-      <a href="https://github.com/tharusha-sandeep/it3030-paf-2026-smart-campus-group25"><strong>🔗 View Repository →</strong></a>
+      <a href="[https://github.com/tharusha-sandeep/it3030-paf-2026-smart-campus-group25](https://github.com/tharusha-sandeep/it3030-paf-2026-smart-campus-group25)"><strong>🔗 View Repository →</strong></a>
     </td>
     <td width="50%" valign="top">
       <h3>🔍 Campus Lost &amp; Found System</h3>
@@ -80,13 +86,13 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
       <p>
         <code>React</code> <code>JavaScript</code> <code>REST API</code>
       </p>
-      <a href="https://github.com/tharusha-sandeep/lostandfound"><strong>🔗 View Repository →</strong></a>
+      <a href="[https://github.com/tharusha-sandeep/lostandfound](https://github.com/tharusha-sandeep/lostandfound)"><strong>🔗 View Repository →</strong></a>
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <p>👉 <strong><a href="https://tharusha-portfolio-five.vercel.app/#home">Explore live demos &amp; more projects on my Portfolio →</a></strong></p>
+  <p>👉 <strong><a href="[https://tharusha-portfolio-five.vercel.app/#home](https://tharusha-portfolio-five.vercel.app/#home)">Explore live demos &amp; more projects on my Portfolio →</a></strong></p>
 </div>
 
 <br />
