@@ -2,17 +2,17 @@
 
 <img src="./header.svg" width="100%" alt="Tharusha Ranasinghe" />
 
-<p>
-  <strong>
-    <a href="[https://tharusha-portfolio-five.vercel.app/#home](https://tharusha-portfolio-five.vercel.app/#home)">🌐 Portfolio</a>
-    &nbsp;&nbsp;•&nbsp;&nbsp;
-    <a href="[https://www.linkedin.com/in/tharusha-ranasinghe-/](https://www.linkedin.com/in/tharusha-ranasinghe-/)">💼 LinkedIn</a>
-    &nbsp;&nbsp;•&nbsp;&nbsp;
-    <a href="mailto:tharusandeep2001@gmail.com">📧 Email</a>
-  </strong>
-</p>
-
 </div>
+
+<br />
+
+<p align="center">
+  <a href="https://tharusha-portfolio-five.vercel.app/#home">🌐 Portfolio</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/tharusha-ranasinghe-/">💼 LinkedIn</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="mailto:tharusandeep2001@gmail.com">📧 Email</a>
+</p>
 
 ---
 
@@ -39,6 +39,8 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
   <img src="./stack.svg" width="100%" alt="Tech Stack and Tools" />
 </div>
 
+<br />
+
 <details>
   <summary>View as plain text</summary>
 
@@ -47,7 +49,7 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
   * **Backend:** Node.js, Express.js, Flask, Spring Boot
   * **Databases:** MongoDB, PostgreSQL, SQLite, SQL
   * **Tools:** Git, GitHub, VS Code, MongoDB Compass
-  * **Fundamentals:** OOP, Data Structures & Algorithms, REST APIs, MVC Architecture, Database Design, Agile / Scrum[cite: 1]
+  * **Fundamentals:** OOP, Data Structures & Algorithms, REST APIs, MVC Architecture, Database Design, Agile / Scrum
 </details>
 
 ---
@@ -56,7 +58,7 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
 
 <table width="100%">
   <tr>
-    <td colspan="2" valign="top">
+    <td valign="top">
       <h3>📚 LibraHub — Library Management System</h3>
       <p>
         Full-stack library management platform built with clean OOP architecture (abstraction, inheritance, polymorphism, encapsulation). Features role-based admin/staff authentication, password hashing, CSRF protection, borrowing &amp; return workflows, transaction history, and an analytical reporting dashboard.
@@ -64,9 +66,12 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
       <p>
         <code>Python</code> <code>Flask</code> <code>SQLite</code> <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code>
       </p>
-      <a href="[https://github.com/tharusha-sandeep/Library-Management-System](https://github.com/tharusha-sandeep/Library-Management-System)"><strong>🔗 View Repository →</strong></a>
+      <a href="https://github.com/tharusha-sandeep/Library-Management-System">🔗 View Repository →</a>
     </td>
   </tr>
+</table>
+
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>🏛️ Smart Campus Management System</h3>
@@ -76,7 +81,7 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
       <p>
         <code>React</code> <code>Spring Boot</code> <code>PostgreSQL</code>
       </p>
-      <a href="[https://github.com/tharusha-sandeep/it3030-paf-2026-smart-campus-group25](https://github.com/tharusha-sandeep/it3030-paf-2026-smart-campus-group25)"><strong>🔗 View Repository →</strong></a>
+      <a href="https://github.com/tharusha-sandeep/it3030-paf-2026-smart-campus-group25">🔗 View Repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🔍 Campus Lost &amp; Found System</h3>
@@ -86,14 +91,16 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
       <p>
         <code>React</code> <code>JavaScript</code> <code>REST API</code>
       </p>
-      <a href="[https://github.com/tharusha-sandeep/lostandfound](https://github.com/tharusha-sandeep/lostandfound)"><strong>🔗 View Repository →</strong></a>
+      <a href="https://github.com/tharusha-sandeep/lostandfound">🔗 View Repository →</a>
     </td>
   </tr>
 </table>
 
-<div align="center">
-  <p>👉 <strong><a href="[https://tharusha-portfolio-five.vercel.app/#home](https://tharusha-portfolio-five.vercel.app/#home)">Explore live demos &amp; more projects on my Portfolio →</a></strong></p>
-</div>
+<br />
+
+<p align="center">
+  👉 <a href="https://tharusha-portfolio-five.vercel.app/#home">Explore live demos &amp; more projects on my Portfolio →</a>
+</p>
 
 <br />
 
