@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 406 194" width="406" height="194">
+  <defs>
+    <clipPath id="scClip">
+      <rect x="0" y="0" width="406" height="194" rx="14" ry="14" />
+    </clipPath>
+    <linearGradient id="scBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1F" />
+      <stop offset="100%" stop-color="#0D1F3C" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#scClip)">
+    <rect x="0" y="0" width="406" height="194" fill="url(#scBg)" />
+    <rect x="0.75" y="0.75" width="404.5" height="192.5" rx="13.5" fill="none" stroke="#1E3A8A" stroke-width="1.5" />
+
+    <rect x="24" y="24" width="4" height="20" rx="2" fill="#38BDF8" />
+    <text x="38" y="40" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">
+      Smart Campus Management System
+    </text>
+
+    <text x="24" y="70" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5">
+      Full-stack campus operations system supporting
+    </text>
+    <text x="24" y="89" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5">
+      facility management, resource booking workflows,
+    </text>
+    <text x="24" y="108" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5">
+      and integrated frontend-backend services.
+    </text>
+
+    <rect x="24" y="124" width="66" height="26" rx="6" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="37" cy="137" r="3.8" fill="#38BDF8" />
+    <text x="47" y="141" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5" font-weight="600">React</text>
+
+    <rect x="98" y="124" width="104" height="26" rx="6" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="111" cy="137" r="3.8" fill="#4ADE80" />
+    <text x="121" y="141" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5" font-weight="600">Spring Boot</text>
+
+    <rect x="210" y="124" width="102" height="26" rx="6" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="223" cy="137" r="3.8" fill="#60A5FA" />
+    <text x="233" y="141" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5" font-weight="600">PostgreSQL</text>
+
+    <text x="24" y="174" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">
+      View Repository →
+    </text>
+  </g>
+</svg>
