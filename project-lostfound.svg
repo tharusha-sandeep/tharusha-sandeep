@@ -1,47 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 406 194" width="406" height="194">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 164" width="830" height="164">
   <defs>
     <clipPath id="lfClip">
-      <rect x="0" y="0" width="406" height="194" rx="14" ry="14" />
+      <rect x="0" y="0" width="830" height="164" rx="14" ry="14" />
     </clipPath>
     <linearGradient id="lfBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#060D1F" />
       <stop offset="100%" stop-color="#0D1F3C" />
     </linearGradient>
+    <linearGradient id="lfBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
   </defs>
 
   <g clip-path="url(#lfClip)">
-    <rect x="0" y="0" width="406" height="194" fill="url(#lfBg)" />
-    <rect x="0.75" y="0.75" width="404.5" height="192.5" rx="13.5" fill="none" stroke="#1E3A8A" stroke-width="1.5" />
+    <rect x="0" y="0" width="830" height="164" fill="url(#lfBg)" />
+    <rect x="0.75" y="0.75" width="828.5" height="162.5" rx="13.5" fill="none" stroke="#1E3A8A" stroke-width="1.5" />
+    <rect x="-240" y="0" width="240" height="2" fill="url(#lfBeam)">
+      <animate attributeName="x" values="-240;830" dur="7.6s" repeatCount="indefinite" />
+    </rect>
 
-    <rect x="24" y="24" width="4" height="20" rx="2" fill="#38BDF8" />
-    <text x="38" y="40" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">
+    
+    <rect x="26" y="24" width="4" height="22" rx="2" fill="#38BDF8" />
+    <text x="42" y="41" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700">
       Campus Lost &amp; Found System
     </text>
 
-    <text x="24" y="70" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5">
-      Web platform for reporting and recovering lost
-    </text>
-    <text x="24" y="89" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5">
-      items with image uploads and a rule-based smart
-    </text>
-    <text x="24" y="108" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5">
-      matching engine (category, color, date, location).
-    </text>
-
-    <rect x="24" y="124" width="66" height="26" rx="6" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
-    <circle cx="37" cy="137" r="3.8" fill="#38BDF8" />
-    <text x="47" y="141" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5" font-weight="600">React</text>
-
-    <rect x="98" y="124" width="96" height="26" rx="6" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
-    <circle cx="111" cy="137" r="3.8" fill="#FACC15" />
-    <text x="121" y="141" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5" font-weight="600">JavaScript</text>
-
-    <rect x="202" y="124" width="86" height="26" rx="6" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
-    <circle cx="215" cy="137" r="3.8" fill="#7DD3FC" />
-    <text x="225" y="141" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5" font-weight="600">REST API</text>
-
-    <text x="24" y="174" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">
+    
+    <rect x="660" y="20" width="144" height="28" rx="14" fill="#0F2547" stroke="#38BDF8" stroke-opacity="0.55" />
+    <text x="732" y="38.5" text-anchor="middle" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">
       View Repository →
     </text>
+
+    
+    <text x="42" y="72" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">
+      Web-based platform for reporting and finding lost items with image uploads and a rule-based
+    </text>
+    <text x="42" y="93" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">
+      smart matching engine using category, color, location, date, and keywords.
+    </text>
+
+    
+    <rect x="42" y="114" width="68" height="28" rx="7" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="57" cy="128" r="4" fill="#38BDF8" />
+    <text x="68" y="132.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">React</text>
+
+    <rect x="120" y="114" width="98" height="28" rx="7" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="135" cy="128" r="4" fill="#FACC15" />
+    <text x="146" y="132.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">JavaScript</text>
+
+    <rect x="228" y="114" width="90" height="28" rx="7" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="243" cy="128" r="4" fill="#7DD3FC" />
+    <text x="254" y="132.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">REST API</text>
   </g>
 </svg>
