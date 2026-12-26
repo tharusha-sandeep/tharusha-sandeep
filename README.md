@@ -56,45 +56,13 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
 
 ### 🚀 Featured Projects
 
-<table width="100%">
-  <tr>
-    <td valign="top">
-      <h3>📚 LibraHub — Library Management System</h3>
-      <p>
-        Full-stack library management platform built with clean OOP architecture (abstraction, inheritance, polymorphism, encapsulation). Features role-based admin/staff authentication, password hashing, CSRF protection, borrowing &amp; return workflows, transaction history, and an analytical reporting dashboard.
-      </p>
-      <p>
-        <code>Python</code> <code>Flask</code> <code>SQLite</code> <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code>
-      </p>
-      <a href="https://github.com/tharusha-sandeep/Library-Management-System">🔗 View Repository →</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/tharusha-sandeep/Library-Management-System"><img src="./project-librahub.svg" width="100%" alt="LibraHub — Library Management System" /></a>
+</p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏛️ Smart Campus Management System</h3>
-      <p>
-        Full-stack campus operations application supporting facility management, resource booking workflows, and integrated frontend-backend services.
-      </p>
-      <p>
-        <code>React</code> <code>Spring Boot</code> <code>PostgreSQL</code>
-      </p>
-      <a href="https://github.com/tharusha-sandeep/it3030-paf-2026-smart-campus-group25">🔗 View Repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔍 Campus Lost &amp; Found System</h3>
-      <p>
-        Web platform for reporting and recovering lost items with image uploads and a rule-based smart matching engine using category, color, location, date, and keywords.
-      </p>
-      <p>
-        <code>React</code> <code>JavaScript</code> <code>REST API</code>
-      </p>
-      <a href="https://github.com/tharusha-sandeep/lostandfound">🔗 View Repository →</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/tharusha-sandeep/it3030-paf-2026-smart-campus-group25"><img src="./project-campus.svg" width="48.5%" alt="Smart Campus Management System" /></a>&nbsp;&nbsp;<a href="https://github.com/tharusha-sandeep/lostandfound"><img src="./project-lostfound.svg" width="48.5%" alt="Campus Lost & Found System" /></a>
+</p>
 
 <br />
 
