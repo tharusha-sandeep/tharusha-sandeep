@@ -20,16 +20,9 @@
 
 I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Software Engineer Intern**, focused on building practical web applications, strengthening core software engineering fundamentals, and writing clean, maintainable code.
 
-```json
-{
-  "role": "Software Engineer Intern",
-  "degree": "BSc (Hons) in IT — SLIIT (2023 – 2027)",
-  "location": "Sri Lanka",
-  "stack": ["React", "Node.js", "Express", "Flask", "Spring Boot"],
-  "databases": ["MongoDB", "PostgreSQL", "SQLite", "SQL"],
-  "focus": ["Web Apps", "REST APIs", "OOP", "DSA", "DB Design"]
-}
-```
+<div align="center">
+  <img src="./about.svg" width="100%" alt="Tharusha Ranasinghe Profile JSON" />
+</div>
 
 ---
 
@@ -38,19 +31,6 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
 <div align="center">
   <img src="./stack.svg" width="100%" alt="Tech Stack and Tools" />
 </div>
-
-<br />
-
-<details>
-  <summary>View as plain text</summary>
-
-  * **Languages:** Python, JavaScript, Java, C++, C
-  * **Frontend:** React.js, HTML5, CSS3
-  * **Backend:** Node.js, Express.js, Flask, Spring Boot
-  * **Databases:** MongoDB, PostgreSQL, SQLite, SQL
-  * **Tools:** Git, GitHub, VS Code, MongoDB Compass
-  * **Fundamentals:** OOP, Data Structures & Algorithms, REST APIs, MVC Architecture, Database Design, Agile / Scrum
-</details>
 
 ---
 
@@ -61,7 +41,11 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
 </p>
 
 <p align="center">
-  <a href="https://github.com/tharusha-sandeep/it3030-paf-2026-smart-campus-group25"><img src="./project-campus.svg" width="48.5%" alt="Smart Campus Management System" /></a>&nbsp;&nbsp;<a href="https://github.com/tharusha-sandeep/lostandfound"><img src="./project-lostfound.svg" width="48.5%" alt="Campus Lost & Found System" /></a>
+  <a href="https://github.com/tharusha-sandeep/it3030-paf-2026-smart-campus-group25"><img src="./project-campus.svg" width="100%" alt="Smart Campus Management System" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/tharusha-sandeep/lostandfound"><img src="./project-lostfound.svg" width="100%" alt="Campus Lost & Found System" /></a>
 </p>
 
 <br />
