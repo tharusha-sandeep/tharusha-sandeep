@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Tharusha Ranasinghe" />
+<img src="./header.svg" width="100%" alt="Tharusha Ranasinghe" />
 
 <p>
   <strong>
@@ -91,4 +91,4 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
 
 <br />
 
-<img src="assets/footer.svg" width="100%" alt="Always learning. Always building." />
+<img src="./footer.svg" width="100%" alt="Always learning. Always building." />
