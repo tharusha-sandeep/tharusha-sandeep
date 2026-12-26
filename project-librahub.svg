@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 164" width="830" height="164">
+  <defs>
+    <clipPath id="libClip">
+      <rect x="0" y="0" width="830" height="164" rx="14" ry="14" />
+    </clipPath>
+    <linearGradient id="libBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1F" />
+      <stop offset="100%" stop-color="#0D1F3C" />
+    </linearGradient>
+    <linearGradient id="libBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#libClip)">
+    <rect x="0" y="0" width="830" height="164" fill="url(#libBg)" />
+    <rect x="0.75" y="0.75" width="828.5" height="162.5" rx="13.5" fill="none" stroke="#1E3A8A" stroke-width="1.5" />
+    <rect x="-240" y="0" width="240" height="2" fill="url(#libBeam)">
+      <animate attributeName="x" values="-240;830" dur="6s" repeatCount="indefinite" />
+    </rect>
+
+    
+    <rect x="26" y="24" width="4" height="22" rx="2" fill="#38BDF8" />
+    <text x="42" y="41" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700">
+      LibraHub — Library Management System
+    </text>
+
+    
+    <rect x="660" y="20" width="144" height="28" rx="14" fill="#0F2547" stroke="#38BDF8" stroke-opacity="0.55" />
+    <text x="732" y="38.5" text-anchor="middle" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">
+      View Repository →
+    </text>
+
+    
+    <text x="42" y="72" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">
+      Full-stack library management platform with OOP architecture, RBAC authentication, password
+    </text>
+    <text x="42" y="93" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">
+      hashing, CSRF protection, borrowing &amp; return workflows, and an analytical reporting dashboard.
+    </text>
+
+    
+    <rect x="42" y="114" width="76" height="28" rx="7" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="57" cy="128" r="4" fill="#3776AB" />
+    <text x="68" y="132.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">Python</text>
+
+    <rect x="128" y="114" width="66" height="28" rx="7" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="143" cy="128" r="4" fill="#E2E8F0" />
+    <text x="154" y="132.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">Flask</text>
+
+    <rect x="204" y="114" width="72" height="28" rx="7" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="219" cy="128" r="4" fill="#38BDF8" />
+    <text x="230" y="132.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">SQLite</text>
+
+    <rect x="286" y="114" width="76" height="28" rx="7" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="301" cy="128" r="4" fill="#EF4444" />
+    <text x="312" y="132.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">HTML5</text>
+
+    <rect x="372" y="114" width="68" height="28" rx="7" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="387" cy="128" r="4" fill="#60A5FA" />
+    <text x="398" y="132.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">CSS3</text>
+
+    <rect x="450" y="114" width="98" height="28" rx="7" fill="#0F2547" stroke="#2563EB" stroke-opacity="0.5" />
+    <circle cx="465" cy="128" r="4" fill="#FACC15" />
+    <text x="476" y="132.5" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">JavaScript</text>
+  </g>
+</svg>
