@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 314" width="830" height="314">
+  <defs>
+    <clipPath id="aboutClip">
+      <rect x="0" y="0" width="830" height="314" rx="16" ry="16" />
+    </clipPath>
+    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1F" />
+      <stop offset="100%" stop-color="#0D1F3C" />
+    </linearGradient>
+    <linearGradient id="aboutBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#aboutClip)">
+    <rect x="0" y="0" width="830" height="314" fill="url(#aboutBg)" />
+    <rect x="0.75" y="0.75" width="828.5" height="312.5" rx="15.5" fill="none" stroke="#1E3A8A" stroke-width="1.5" />
+
+    
+    <rect x="-260" y="0" width="260" height="2" fill="url(#aboutBeam)">
+      <animate attributeName="x" values="-260;830" dur="6.2s" repeatCount="indefinite" />
+    </rect>
+
+    
+    <rect x="24" y="24" width="383" height="78" rx="10" fill="#0B1A33" stroke="#1E3A8A" stroke-opacity="0.75" stroke-width="1.2" />
+    <circle cx="47" cy="49" r="3.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="58" y="53" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">ROLE</text>
+    <text x="42" y="80" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Software Engineer Intern</text>
+
+    
+    <rect x="423" y="24" width="383" height="78" rx="10" fill="#0B1A33" stroke="#1E3A8A" stroke-opacity="0.75" stroke-width="1.2" />
+    <circle cx="446" cy="49" r="3.5" fill="#4ADE80" />
+    <text x="457" y="53" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">LOCATION</text>
+    <text x="441" y="80" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Sri Lanka</text>
+
+    
+    <rect x="24" y="118" width="383" height="78" rx="10" fill="#0B1A33" stroke="#1E3A8A" stroke-opacity="0.75" stroke-width="1.2" />
+    <circle cx="47" cy="143" r="3.5" fill="#60A5FA" />
+    <text x="58" y="147" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">DEGREE</text>
+    <text x="42" y="174" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">BSc (Hons) in IT — SLIIT (2023 – 2027)</text>
+
+    
+    <rect x="423" y="118" width="383" height="78" rx="10" fill="#0B1A33" stroke="#1E3A8A" stroke-opacity="0.75" stroke-width="1.2" />
+    <circle cx="446" cy="143" r="3.5" fill="#2DD4BF" />
+    <text x="457" y="147" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">DATABASES</text>
+    <text x="441" y="174" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">MongoDB • PostgreSQL • SQLite • SQL</text>
+
+    
+    <rect x="24" y="212" width="383" height="78" rx="10" fill="#0B1A33" stroke="#1E3A8A" stroke-opacity="0.75" stroke-width="1.2" />
+    <circle cx="47" cy="237" r="3.5" fill="#FACC15" />
+    <text x="58" y="241" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">STACK</text>
+    <text x="42" y="268" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">React • Node.js • Express • Flask • Spring Boot</text>
+
+    
+    <rect x="423" y="212" width="383" height="78" rx="10" fill="#0B1A33" stroke="#1E3A8A" stroke-opacity="0.75" stroke-width="1.2" />
+    <circle cx="446" cy="237" r="3.5" fill="#818CF8" />
+    <text x="457" y="241" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">FOCUS</text>
+    <text x="441" y="268" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Web Apps • REST APIs • OOP • DSA • DB Design</text>
+  </g>
+</svg>
