@@ -31,7 +31,7 @@
 
 I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Software Engineer Intern**, focused on building practical web applications, strengthening core software engineering fundamentals, and solving real-world problems.
 
-- 💼 **Currently:** Software Engineer Intern @ **Raxwo**
+- 💼 **Currently:** Software Engineer Intern 
 - 🎓 **Education:** BSc (Hons) in Information Technology — **SLIIT** *(2023 – 2027)*
 - 🛠️ **Building with:** React, Node.js, Express, Python (Flask), and Spring Boot
 - 🧠 **Core Focus:** Web Development, Object-Oriented Programming, Data Structures & Algorithms, and Database Design
