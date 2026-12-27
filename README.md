@@ -7,9 +7,9 @@
 
 # Hi, I'm Tharusha Ranasinghe 👋
 
-<a href="https://tharusha-portfolio-five.vercel.app/#home">
+<!-- <a href="https://tharusha-portfolio-five.vercel.app/#home">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Software+Engineer+Intern+%40+Raxwo;Building+Full-Stack+Web+Applications;BSc+(Hons)+IT+Undergraduate+%40+SLIIT" alt="Typing SVG" />
-</a>
+</a> -->
 
 <p>
   <a href="https://tharusha-portfolio-five.vercel.app/#home">
