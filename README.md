@@ -54,13 +54,13 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
 
 ---
 
-### 🚀 Featured Projects
+<!-- ### 🚀 Featured Projects
 
 | Project | Overview | Stack | Code |
 | :--- | :--- | :--- | :---: |
 | **LibraHub — Library Management System** | Full-stack platform with OOP architecture, RBAC authentication, password hashing, CSRF protection, borrowing/return workflows, and an analytics dashboard. | `Python` `Flask` `SQLite` `JS` | [Repo](https://github.com/tharusha-sandeep/Library-Management-System) |
 | **Smart Campus Management System** | Full-stack campus operations system featuring facility management, resource booking, and integrated frontend/backend services. | `React` `Spring Boot` `PostgreSQL` | [Repo](https://github.com/tharusha-sandeep/it3030-paf-2026-smart-campus-group25) |
-| **Campus Lost & Found System** | Web platform for reporting and recovering lost items with image uploads and a rule-based smart matching engine (category, color, location, date, keywords). | `React` `JavaScript` `REST API` | [Repo](https://github.com/tharusha-sandeep/lostandfound) |
+| **Campus Lost & Found System** | Web platform for reporting and recovering lost items with image uploads and a rule-based smart matching engine (category, color, location, date, keywords). | `React` `JavaScript` `REST API` | [Repo](https://github.com/tharusha-sandeep/lostandfound) | -->
 
 👉 Explore live demos and more projects on my **[Portfolio Website](https://tharusha-portfolio-five.vercel.app/#home)**.
 
