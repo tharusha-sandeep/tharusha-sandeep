@@ -29,7 +29,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Software Engineer Intern at Raxwo**, focused on building practical web applications, strengthening core software engineering fundamentals, and solving real-world problems.
+I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Software Engineer Intern**, focused on building practical web applications, strengthening core software engineering fundamentals, and solving real-world problems.
 
 - 💼 **Currently:** Software Engineer Intern @ **Raxwo**
 - 🎓 **Education:** BSc (Hons) in Information Technology — **SLIIT** *(2023 – 2027)*
