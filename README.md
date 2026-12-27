@@ -2,6 +2,12 @@
 
 <img src="./header.svg" width="100%" alt="Tharusha Ranasinghe" />
 
+</div>
+
+<table width="100%" bgcolor="#F6F8FC">
+<tr>
+<td>
+
 
 
 
@@ -82,7 +88,11 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
   <img src="https://streak-stats.demolab.com/?user=tharusha-sandeep&background=00000000&border=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=58A6FF&sideNums=8B949E&dates=8B949E" alt="GitHub Streak" />
 
 </div>
+</td>
+</tr>
+</table>
 
+<div align="center">
 
 
 
