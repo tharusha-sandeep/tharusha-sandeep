@@ -66,18 +66,23 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
 
 ---
 
+
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=tharusha-sandeep&show_icons=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E&border_color=30363D" alt="Tharusha's GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharusha-sandeep&layout=compact&bg_color=00000000&title_color=58A6FF&text_color=8B949E&border_color=30363D" alt="Top Languages" />
+
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=tharusha-sandeep&show_icons=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E&border_color=30363D" alt="Tharusha's GitHub Stats" />
+
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tharusha-sandeep&layout=compact&bg_color=00000000&title_color=58A6FF&text_color=8B949E&border_color=30363D" alt="Top Languages" />
+
 </div>
 
 <div align="center">
+
   <img src="https://streak-stats.demolab.com/?user=tharusha-sandeep&background=00000000&border=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=58A6FF&sideNums=8B949E&dates=8B949E" alt="GitHub Streak" />
+
 </div>
 
----
 
 
 
