@@ -79,9 +79,7 @@ I'm a fourth-year **Information Technology undergraduate at SLIIT** and **Softwa
 
 ---
 
-<div align="center">
-  <sub><i>Always learning. Always building.</i></sub>
-</div>
+
 
 
 <img src="./footer.svg" width="100%" alt="Always learning. Always building." />
